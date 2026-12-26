@@ -1,0 +1,4 @@
+fontmake
+fonttools[ufo,woff,pathops]
+ufoLib2
+numpy
